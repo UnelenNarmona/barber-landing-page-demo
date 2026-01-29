@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Barbería Aurea — Profesional & Elegante</title>
+  <meta name="description" content="Barbería Aurea — cortes y afeitados profesionales en un estilo clásico y moderno. Reserva tu turno y descubre nuestros servicios." />
+  <meta name="author" content="Barbería Aurea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <div class="brand-mark" aria-hidden="true">✂︎</div>
+        <div class="brand-text">
+          <h1>Barbería Aurea</h1>
+          <span>Clásico. Moderno. Profesional.</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList" aria-label="Abrir menú">
+          <span class="burger" aria-hidden="true"></span>
+        </button>
+        <ul id="navList" class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#about">Sobre Nosotros</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#reseñas">Reseñas</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contactos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero section">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h2 class="reveal">Bienvenido a Barbería Aurea</h2>
+          <p class="lead reveal delay">Donde la tradición se encuentra con la precisión moderna. Experiencias diseñadas para el cuidado masculino: cortes a la medida, afeitados clásicos y servicios premium.</p>
+          <ul class="hero-features reveal delay-2" aria-hidden="true">
+            <li>Profesionales certificados</li>
+            <li>Productos premium</li>
+            <li>Ambiente exclusivo</li>
+          </ul>
+          <div class="hero-actions reveal delay-3">
+            <a class="btn primary" href="#servicios">Ver Servicios</a>
+            <a class="btn ghost" href="#contacto">Reservar Turno</a>
+          </div>
+        </div>
+
+        <div class="hero-image reveal delay">
+          <div class="portrait" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,40 C300,80 900,0 1200,40 L1200,60 L0,60 Z" fill="#2b2b2b"/></svg>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicios" class="section servicios">
+      <div class="container">
+        <h3 class="section-title reveal">Servicios</h3>
+        <p class="section-sub reveal delay">En Barbería Aurea combinamos técnicas clásicas con herramientas modernas para lograr resultados consistentes y personalizados.</p>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="card-head">
+              <h4>Corte Clásico</h4>
+              <span class="price">Desde $20</span>
+            </div>
+            <p>Duración: 35-45 min — Análisis del estilo, lavado rápido, corte a máquina y tijera con acabado detallado.</p>
+            <ul class="service-meta">
+              <li>Incluye styling</li>
+              <li>Producto de acabado</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay">
+            <div class="card-head">
+              <h4>Afeitado Tradicional</h4>
+              <span class="price">Desde $18</span>
+            </div>
+            <p>Duración: 30-40 min — Preparación con toalla caliente, espuma premium y navaja. Cuidado post-afeitado incluido.</p>
+            <ul class="service-meta">
+              <li>Toalla caliente</li>
+              <li>Loción calmante</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="card-head">
+              <h4>Perfilado de Barba</h4>
+              <span class="price">Desde $12</span>
+            </div>
+            <p>Duración: 20-30 min — Profileado con navaja, diseño de líneas y toque final con aceite para barba.</p>
+            <ul class="service-meta">
+              <li>Acabado natural</li>
+              <li>Consejo de mantenimiento</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <div class="card-head">
+              <h4>Paquete Premium</h4>
+              <span class="price">Desde $45</span>
+            </div>
+            <p>Duración: 75-90 min — Corte + afeitado tradicional + masaje capilar corto + tratamiento hidratante.</p>
+            <ul class="service-meta">
+              <li>Experiencia completa</li>
+              <li>Set de cuidado de cortesía</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-4">
+            <div class="card-head">
+              <h4>Color & Cobertura</h4>
+              <span class="price">Desde $28</span>
+            </div>
+            <p>Duración: 45-60 min — Cobertura de canas y retoque de tonos con productos de baja agresividad.</p>
+            <ul class="service-meta">
+              <li>Consulta previa</li>
+              <li>Sin amoníaco (opciones)</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-5">
+            <div class="card-head">
+              <h4>Corte Infantil</h4>
+              <span class="price">Desde $15</span>
+            </div>
+            <p>Duración: 25-30 min — Ambiente adaptado, cortes rápidos y amigables para los más chicos.</p>
+            <ul class="service-meta">
+              <li>Juguetes y atención personalizada</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-6">
+            <div class="card-head">
+              <h4>Express Styling</h4>
+              <span class="price">Desde $10</span>
+            </div>
+            <p>Duración: 15-20 min — Ajustes rápidos, peinados y retoques para eventos.</p>
+            <ul class="service-meta">
+              <li>Servicio rápido</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-7">
+            <div class="card-head">
+              <h4>Tratamientos Capilares</h4>
+              <span class="price">Desde $25</span>
+            </div>
+            <p>Duración: 30-45 min — Hidratación profunda, anti-frizz y opciones para cuero cabelludo sensible.</p>
+            <ul class="service-meta">
+              <li>Productos profesionales</li>
+            </ul>
+            <a class="card-link" href="#contacto">Reservar</a>
+          </article>
+
+          <article class="service-card reveal delay-8">
+            <div class="card-head">
+              <h4>Tarjeta Regalo</h4>
+              <span class="price">Desde $20</span>
+            </div>
+            <p>El regalo perfecto: tarjetas con monto flexible para sorprender a quien quieras.</p>
+            <ul class="service-meta">
+              <li>Formato físico o digital</li>
+            </ul>
+            <a class="card-link" href="#contacto">Comprar</a>
+          </article>
+        </div>
+
+        <div class="services-extra reveal delay-9">
+          <h4>Promociones y paquetes corporativos</h4>
+          <p>Ofrecemos paquetes mensuales y descuentos para empresas. Consultá planes corporativos y reservas grupales.</p>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,20 C300,-20 900,60 1200,20 L1200,60 L0,60 Z" fill="#f5f5f6"/></svg>
+      </div>
+    </section>
+
+    <!-- ABOUT / TEAM / HISTORY -->
+    <section id="about" class="section sobre">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=2b0b4b0b05a0b2f7f4a8a9c0e6b1d3aa" alt="Equipo de barberos en barbería" />
+        </div>
+
+        <div class="about-text">
+          <h3 class="section-title reveal">Nuestra historia</h3>
+          <p class="lead reveal delay">Fundada en 2012, Barbería Aurea nació de la pasión por la barbería clásica y la búsqueda de una experiencia completa para el cliente. Con más de una década de servicio, combinamos técnica, estética y mejores productos para garantizar resultados consistentes.</p>
+
+          <h4 class="reveal delay-2">Misión</h4>
+          <p class="reveal delay-2">Brindar un servicio profesional, respetuoso y personalizado que realce la confianza de cada cliente, manteniendo altos estándares de higiene y atención.</p>
+
+          <h4 class="reveal delay-3">Valores</h4>
+          <ul class="about-list reveal delay-3">
+            <li>Profesionalismo</li>
+            <li>Calidad</li>
+            <li>Respeto al cliente</li>
+            <li>Innovación en técnicas</li>
+          </ul>
+
+          <a class="btn primary reveal delay-4" href="#galeria">Ver Galería</a>
+        </div>
+      </div>
+
+      <div class="team container reveal delay-5">
+        <h4>Conocé al equipo</h4>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9a3d3d8a5aedf7b8c0c8b3a7d4b2a6f3" alt="Barbero - Marco" />
+            <h5>Marco Díaz</h5>
+            <p class="muted-small">Barbero Senior — Especialista en cortes clásicos y navaja.</p>
+          </div>
+
+          <div class="team-card reveal delay">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6d3b5b7be8c9b0b3c1a4f9c3d9b8a7e8" alt="Barbero - Lucia" />
+            <h5>Lucía Gómez</h5>
+            <p class="muted-small">Especialista en perfilados y diseños de barba.</p>
+          </div>
+
+          <div class="team-card reveal delay-2">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541534401786-1bca4f9a9b32?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=fd3bf9a7d3e6b2a6b1c2a9e0f4b6c7a2" alt="Barbero - Diego" />
+            <h5>Diego Morales</h5>
+            <p class="muted-small">Colorista y tratamientos capilares.</p>
+          </div>
+
+          <div class="team-card reveal delay-3">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1544117516-0a9f3b6cbbd6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b6c8a2d4a1b3e2f5a9c7d3b1a2f8c6e" alt="Barbero - Javier" />
+            <h5>Javier Ramírez</h5>
+            <p class="muted-small">Atención al cliente y reservas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,40 C300,0 900,80 1200,40 L1200,60 L0,60 Z" fill="#2b2b2b"/></svg>
+      </div>
+    </section>
+
+    <!-- GALLERY / BEFORE-AFTER -->
+    <section id="galeria" class="section galeria">
+      <div class="container">
+        <h3 class="section-title reveal">Galería</h3>
+        <p class="section-sub reveal delay">Antes y después, cortes destacados y el ambiente del local.</p>
+
+        <div class="gallery-grid reveal delay-2">
+          <!-- multiple images (Unsplash) -->
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 1">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=600&auto=format&fit=crop" alt="Interior elegante barbería">
+            <span class="caption">Interior del local</span>
+          </button>
+
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1551844546-1f4b9b312b3f?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 2">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1551844546-1f4b9b312b3f?q=80&w=600&auto=format&fit=crop" alt="Barbero trabajando en corte">
+            <span class="caption">Detalle del corte</span>
+          </button>
+
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 3">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=600&auto=format&fit=crop" alt="Afeitado tradicional">
+            <span class="caption">Afeitado tradicional</span>
+          </button>
+
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 4">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=600&auto=format&fit=crop" alt="Set de productos">
+            <span class="caption">Productos premium</span>
+          </button>
+
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 5">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=600&auto=format&fit=crop" alt="Corte moderno">
+            <span class="caption">Corte moderno</span>
+          </button>
+
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop" aria-label="Abrir imagen 6">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=600&auto=format&fit=crop" alt="Equipo profesional">
+            <span class="caption">Nuestro equipo</span>
+          </button>
+        </div>
+
+        <h4 class="reveal delay-3">Antes y Después</h4>
+        <p class="reveal delay-3">Compará transformaciones reales realizadas por nuestro equipo.</p>
+
+        <div class="before-after reveal delay-4" aria-hidden="true">
+          <div class="ba-wrapper">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=900&auto=format&fit=crop" alt="Antes" class="ba-before">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1544716278-1f3d9b9f6a6b?q=80&w=900&auto=format&fit=crop" alt="Después" class="ba-after">
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Ajustar antes y después">
+          </div>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,20 C300,60 900,-20 1200,20 L1200,60 L0,60 Z" fill="#f5f5f6"/></svg>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    
+<section id="reseñas" class="section reseñas">
+  <div class="container">
+    <h3 class="section-title reveal">Reseñas</h3>
+    <p class="section-sub reveal delay">Lo que dicen nuestros clientes</p>
+
+    <div class="reviews-wrap" aria-live="polite">
+      <div class="reviews-slider" id="reviewsSlider">
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">AL</div>
+            <cite>Alejandro L. • 2025-12-08 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Excelente atención, me explicaron cada paso y el corte quedó impecable. Volveré con amigos."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">MA</div>
+            <cite>Martina A. • 2025-11-21 • Ciudad <span class="stars">★★★★☆</span></cite>
+          </div>
+          <p>"Mi pareja salió encantado con el afeitado. Buen precio y buena onda. Recomendable."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">CR</div>
+            <cite>Carlos R. • 2025-10-02 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Un clásico renovado: ambiente cuidado, cortes precisos y productos de calidad. 10/10."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">SF</div>
+            <cite>Sofía F. • 2025-09-15 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Regalé una sesión y fue todo perfecto. Atención amable y puntualidad. Volveremos."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">DM</div>
+            <cite>Diego M. • 2025-08-30 • Ciudad <span class="stars">★★★★☆</span></cite>
+          </div>
+          <p>"Buen servicio. El perfilado fue exactamente lo que pedí. Me gustó el consejo de mantenimiento."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">LR</div>
+            <cite>Laura R. • 2025-07-10 • Ciudad <span class="stars">★★★☆☆</span></cite>
+          </div>
+          <p>"La experiencia en general fue buena, aunque tardaron un poco más de lo previsto. Resultado correcto."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">JP</div>
+            <cite>Joaquín P. • 2025-06-18 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Me encantó el acabado y el trato. Productos que usan se notan de primera. Muy recomendable."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">NS</div>
+            <cite>Nicolás S. • 2025-05-04 • Ciudad <span class="stars">★★★★☆</span></cite>
+          </div>
+          <p>"Buen lugar para un corte rápido y serio. La música y el ambiente ayudan a desconectar."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">VT</div>
+            <cite>Victoria T. • 2025-04-12 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Mis dos hermanos y yo fuimos: todos salimos muy contentos. Atención personalizada y profesionales."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">EM</div>
+            <cite>Emilio M. • 2025-03-01 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Reservé para un evento y el resultado fue impecable; llegaron a tiempo y el corte duró semanas."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">PF</div>
+            <cite>Paula F. • 2025-02-14 • Ciudad <span class="stars">★★★★☆</span></cite>
+          </div>
+          <p>"Buen trato, ambiente limpio y opciones para piel sensible. Volvería para un tratamiento capilar."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">GD</div>
+            <cite>Gonzalo D. • 2025-01-21 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Corte profesional y asesoramiento claro. Me ofrecieron productos que funcionan y no me arrepiento."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">MC</div>
+            <cite>Mariana C. • 2024-12-05 • Ciudad <span class="stars">★★★★☆</span></cite>
+          </div>
+          <p>"Buena experiencia para regalar. La persona que atendió fue muy cuidadosa y detallista."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">OR</div>
+            <cite>Oscar R. • 2024-11-11 • Ciudad <span class="stars">★★★★★</span></cite>
+          </div>
+          <p>"Ahora es mi barbería de confianza. Consistencia, limpieza y un trato excelente."</p>
+        </blockquote>
+
+        <blockquote class="review">
+          <div class="review-head">
+            <div class="avatar">AB</div>
+            <cite>Ana B. • 2024-10-02 • Ciudad <span class="stars">★★★☆☆</span></cite>
+          </div>
+          <p>"El corte estuvo bien, pero creo que pueden mejorar la espera. Aun así, volvería por la calidad."</p>
+        </blockquote>
+      </div>
+
+      <div class="reviews-controls">
+        <button id="prevReview" aria-label="Reseña anterior">◀</button>
+        <button id="nextReview" aria-label="Siguiente reseña">▶</button>
+      </div>
+    </div>
+
+    <div class="reviews-stats reveal delay-2">
+      <strong>4.7</strong> promedio de 2.031 reseñas
+    </div>
+  </div>
+
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,40 C300,0 900,80 1200,40 L1200,60 L0,60 Z" fill="#2b2b2b"/></svg>
+  </div>
+</section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq">
+      <div class="container">
+        <h3 class="section-title reveal">Preguntas frecuentes</h3>
+        <div class="faq-grid reveal delay">
+          <details>
+            <summary>¿Necesito reservar con antelación?</summary>
+            <div class="faq-body">Recomendamos reservar, especialmente fines de semana y horarios pico. Podés reservar por teléfono, WhatsApp o nuestro formulario.</div>
+          </details>
+
+          <details>
+            <summary>¿Qué métodos de pago aceptan?</summary>
+            <div class="faq-body">Efectivo, tarjeta de débito/crédito y pagos móviles (MercadoPago, Transferencias).</div>
+          </details>
+
+          <details>
+            <summary>¿Ofrecen productos para llevar?</summary>
+            <div class="faq-body">Sí, contamos con una selección de aceites, ceras y shampoos premium. Preguntá en recepción.</div>
+          </details>
+
+          <details>
+            <summary>¿Tienen opciones para piel sensible?</summary>
+            <div class="faq-body">Sí, trabajamos con líneas especiales para pieles sensibles y hacemos pruebas antes de tratamientos agresivos.</div>
+          </details>
+        </div>
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,20 C300,60 900,-20 1200,20 L1200,60 L0,60 Z" fill="#f5f5f6"/></svg>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="section contacto">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <h3 class="section-title">Contactos</h3>
+          <p class="lead">Reservá turno o consultá por nuestros servicios. También podés venir sin turno en horarios con disponibilidad.</p>
+
+          <ul class="contact-list">
+            <li><strong>Dirección:</strong> Av. Central 123, Ciudad</li>
+            <li><strong>Teléfono:</strong> <a href="tel:+5491112345678">+54 9 11 1234 5678</a></li>
+            <li><strong>Email:</strong> <a href="mailto:contacto@barberiaaurea.com">contacto@barberiaaurea.com</a></li>
+            <li><strong>Horario:</strong> Lun - Vie 9:00 - 20:00 • Sáb 9:00 - 14:00</li>
+          </ul>
+
+          <div class="socials">
+            <a href="#" aria-label="Instagram" class="social-btn">Instagram</a>
+            <a href="#" aria-label="Facebook" class="social-btn">Facebook</a>
+            <a href="#" aria-label="WhatsApp" class="social-btn">WhatsApp</a>
+          </div>
+
+          <div class="map reveal delay-2" aria-hidden="true">
+            <!-- Mapa embebido (ejemplo con Google Maps) -->
+            <iframe title="Mapa Barbería Aurea" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.1234567890123!2d-58.3816!3d-34.6037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccac123456789%3A0xabcdef1234567890!2sBarber%C3%ADa%20Aurea!5e0!3m2!1ses-419!2sar!4v1600000000000" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal delay" novalidate>
+          <h4>Reservá tu turno</h4>
+
+          <label>
+            Nombre completo
+            <input type="text" name="name" id="name" required minlength="2" placeholder="Ej. Juan Pérez" />
+          </label>
+
+          <label>
+            Teléfono / WhatsApp
+            <input type="tel" name="phone" id="phone" required placeholder="+54 9 11 1234 5678" />
+          </label>
+
+          <label>
+            Servicio
+            <select name="service" id="service">
+              <option value="corte">Corte Clásico</option>
+              <option value="afeitado">Afeitado Tradicional</option>
+              <option value="perfilado">Perfilado de Barba</option>
+              <option value="paquete">Paquete Premium</option>
+            </select>
+          </label>
+
+          <label>
+            Fecha y hora preferida
+            <input type="datetime-local" name="datetime" id="datetime">
+          </label>
+
+          <label>
+            Comentarios / solicitudes
+            <textarea name="message" id="message" rows="4" placeholder="Indicá si tenés alergias, preferencia de barbero, etc."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Enviar solicitud</button>
+            <button type="reset" class="btn ghost">Limpiar</button>
+          </div>
+
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col about">
+          <a class="brand" href="#top">
+            <div class="brand-mark small" aria-hidden="true">✂︎</div>
+            <div class="brand-text">
+              <h2>Barbería Aurea</h2>
+              <p class="muted-small">Tradición y precisión en cada servicio.</p>
+            </div>
+          </a>
+          <p class="muted-small">Av. Central 123 • Ciudad • <a href="tel:+5491112345678">+54 9 11 1234 5678</a></p>
+          <p class="muted-small">Email: <a href="mailto:contacto@barberiaaurea.com">contacto@barberiaaurea.com</a></p>
+          <p class="muted-small">Síguenos en redes para promociones y eventos.</p>
+        </div>
+
+        <div class="footer-col links">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#about">Sobre Nosotros</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#reseñas">Reseñas</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col hours">
+          <h4>Horario</h4>
+          <p class="muted-small">Lun - Vie: 9:00 - 20:00</p>
+          <p class="muted-small">Sáb: 9:00 - 14:00</p>
+          <a class="small-link" href="#" target="_blank" rel="noopener">Ver en el mapa</a>
+          <h4 style="margin-top:12px;">Reservas</h4>
+          <p class="muted-small">Reservas por teléfono o formulario. Cancelaciones con 24h de anticipación.</p>
+        </div>
+
+        <div class="footer-col newsletter">
+          <h4>Newsletter</h4>
+          <p class="muted-small">Recibí ofertas y novedades (1-2 emails/mes).</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletterEmail">Email</label>
+            <input type="email" id="newsletterEmail" name="email" placeholder="Tu email" required>
+            <div class="newsletter-actions">
+              <button type="submit" class="btn primary small">Suscribirse</button>
+            </div>
+            <div id="newsletterFeedback" class="muted-small" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Barbería Aurea — Todos los derechos reservados.</p>
+        <nav aria-label="Enlaces de pie de página">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contactos</a>
+          <a href="#" class="small-link">Términos</a>
+          <a href="#" class="small-link">Privacidad</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal (hidden) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true" aria-label="Galería">
+    <button class="lightbox-close" aria-label="Cerrar">✕</button>
+    <img src="" alt="" id="lightboxImg" loading="lazy">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
